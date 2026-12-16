@@ -31,8 +31,11 @@ U64 = (1 << 64) - 1
 # Want more? swap light-onlydomains.txt -> pro-onlydomains.txt is 370k and ONLY fits the
 # single-app (no-OTA) partition table.
 DEFAULT_SOURCES = [
-    'https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts',            # base: ads + malware
-    'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt',  # Hagezi Light (wildcard = domain + subdomains)
+    'https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts',
+    'https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts',
+    'https://raw.githubusercontent.com/tiuxo/hosts/master/ads',
+    'https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt',
+    'https://filters.adtidy.org/extension/ublock/filters/11.txt',
 ]
 
 # ||domain^  or  @@||domain^  optionally followed by $modifiers
